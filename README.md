@@ -266,6 +266,6 @@ Made by **[ArtNh](https://github.com/ArtNh)** for Blender 4.5. Screenshots captu
 **如果这套配色让你的 Blender 安静了一点，那就是它存在的意义。**
 **If this palette made your Blender a little quieter, it has done its job.**
 
-⭐ Star · 🐛 Issue · 💬 Feedback
+⭐ [Star](https://github.com/ArtNh/SlateTeal_BlenderTheme) · 🐛 [Issue](https://github.com/ArtNh/SlateTeal_BlenderTheme/issues) · 💬 [Feedback](https://github.com/ArtNh/SlateTeal_BlenderTheme/issues/new)
 
 </div>
